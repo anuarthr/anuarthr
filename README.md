@@ -6,7 +6,9 @@
 
 Santa Marta, Colombia · Open to new opportunities
 
-[Portfolio](https://anuarthr.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/anuarthrincong/) · [Email](mailto:anuarthrincongonzalez@gmail.com)
+<a href="https://anuarthr.vercel.app/"><img src="assets/contact-portfolio.svg" alt="Portfolio" height="70"></a>&nbsp;&nbsp;
+<a href="https://www.linkedin.com/in/anuarthrincong/"><img src="assets/contact-linkedin.svg" alt="LinkedIn" height="70"></a>&nbsp;&nbsp;
+<a href="mailto:anuarthrincongonzalez@gmail.com"><img src="assets/contact-email.svg" alt="Email" height="70"></a>
 
 </div>
 
@@ -36,26 +38,24 @@ I am now focused on bringing language models into real products: LLM assistants 
 
 **Backend**
 
-[![Backend](https://skillicons.dev/icons?i=ts,nodejs,nestjs,py,django,java,spring,prisma)](https://skillicons.dev)
+![TypeScript, Node.js, NestJS, Python, Django, Java, Spring Boot, Prisma](assets/backend.svg)
 
-**Frontend & Mobile** (React Native and Expo for Android)
+**Frontend & Mobile**
 
-[![Frontend](https://skillicons.dev/icons?i=react,nextjs,tailwind,html,css)](https://skillicons.dev)
+![React, Next.js, Tailwind CSS, HTML, CSS, React Native, Expo](assets/frontend.svg)
 
 **Databases**
 
-[![Databases](https://skillicons.dev/icons?i=postgres,redis)](https://skillicons.dev)
-
-PostGIS for geospatial search.
+![PostgreSQL, PostGIS, Redis](assets/databases.svg)
 
 **Cloud, DevOps & Testing**
 
-[![DevOps](https://skillicons.dev/icons?i=docker,githubactions,aws,vercel,git,jest)](https://skillicons.dev)
-
-Also Render and Neon.
+![Docker, GitHub Actions, AWS, Vercel, Render, Neon, Git, Jest](assets/devops.svg)
 
 **AI & ML**
 
-[![AI and ML](https://skillicons.dev/icons?i=py,sklearn)](https://skillicons.dev)
+![Groq, MCP, Claude Code, scikit-learn](assets/ai.svg)
 
-LLMs (Groq, gpt-oss) · MCP · structured output (JSON Schema) · LLM evaluation · prompt-injection guardrails · recommender systems (TF-IDF)
+LLMs (gpt-oss on Groq) with structured output (JSON Schema), LLM evaluation, prompt-injection guardrails and recommender systems (TF-IDF).
+
+<sub>Icons from [skillicons.dev](https://skillicons.dev) and [Simple Icons](https://simpleicons.org), built by `scripts/stack_icons.py`.</sub>
