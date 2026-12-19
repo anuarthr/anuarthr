@@ -6,9 +6,7 @@
 
 Santa Marta, Colombia · Open to new opportunities
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-anuarthr.vercel.app-1c1b19?style=flat-square)](https://anuarthr.vercel.app/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0a66c2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/anuarthrincong/)
-[![Email](https://img.shields.io/badge/Email-ea4335?style=flat-square&logo=gmail&logoColor=white)](mailto:anuarthrincongonzalez@gmail.com)
+[Portfolio](https://anuarthr.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/anuarthrincong/) · [Email](mailto:anuarthrincongonzalez@gmail.com)
 
 </div>
 
@@ -38,43 +36,26 @@ I am now focused on bringing language models into real products: LLM assistants 
 
 **Backend**
 
-![TypeScript](https://img.shields.io/badge/TypeScript-3178c6?style=flat-square&logo=typescript&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![NestJS](https://img.shields.io/badge/NestJS-e0234e?style=flat-square&logo=nestjs&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776ab?style=flat-square&logo=python&logoColor=white)
-![Django](https://img.shields.io/badge/Django-092e20?style=flat-square&logo=django&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ed8b00?style=flat-square&logo=openjdk&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6db33f?style=flat-square&logo=springboot&logoColor=white)
-![Prisma](https://img.shields.io/badge/Prisma-2d3748?style=flat-square&logo=prisma&logoColor=white)
+[![Backend](https://skillicons.dev/icons?i=ts,nodejs,nestjs,py,django,java,spring,prisma)](https://skillicons.dev)
 
-**Frontend & Mobile**
+**Frontend & Mobile** (React Native and Expo for Android)
 
-![React](https://img.shields.io/badge/React-61dafb?style=flat-square&logo=react&logoColor=black)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06b6d4?style=flat-square&logo=tailwindcss&logoColor=white)
-![React Native](https://img.shields.io/badge/React_Native-61dafb?style=flat-square&logo=react&logoColor=black)
-![Expo](https://img.shields.io/badge/Expo-000020?style=flat-square&logo=expo&logoColor=white)
+[![Frontend](https://skillicons.dev/icons?i=react,nextjs,tailwind,html,css)](https://skillicons.dev)
 
 **Databases**
 
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169e1?style=flat-square&logo=postgresql&logoColor=white)
-![PostGIS](https://img.shields.io/badge/PostGIS-336791?style=flat-square)
-![Redis](https://img.shields.io/badge/Redis-dc382d?style=flat-square&logo=redis&logoColor=white)
+[![Databases](https://skillicons.dev/icons?i=postgres,redis)](https://skillicons.dev)
 
-**AI & ML**
-
-![LLMs](https://img.shields.io/badge/LLMs-Groq_·_gpt--oss-f55036?style=flat-square)
-![MCP](https://img.shields.io/badge/MCP-1c1b19?style=flat-square)
-![Structured output](https://img.shields.io/badge/Structured_output-JSON_Schema-555555?style=flat-square)
-![LLM evaluation](https://img.shields.io/badge/LLM_evaluation-555555?style=flat-square)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-f7931e?style=flat-square&logo=scikitlearn&logoColor=white)
-![pandas](https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+PostGIS for geospatial search.
 
 **Cloud, DevOps & Testing**
 
-![Docker](https://img.shields.io/badge/Docker-2496ed?style=flat-square&logo=docker&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088ff?style=flat-square&logo=githubactions&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-ff9900?style=flat-square&logo=amazonaws&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
-![Render](https://img.shields.io/badge/Render-46e3b7?style=flat-square&logo=render&logoColor=black)
-![Jest](https://img.shields.io/badge/Jest-c21325?style=flat-square&logo=jest&logoColor=white)
+[![DevOps](https://skillicons.dev/icons?i=docker,githubactions,aws,vercel,git,jest)](https://skillicons.dev)
+
+Also Render and Neon.
+
+**AI & ML**
+
+[![AI and ML](https://skillicons.dev/icons?i=py,sklearn)](https://skillicons.dev)
+
+LLMs (Groq, gpt-oss) · MCP · structured output (JSON Schema) · LLM evaluation · prompt-injection guardrails · recommender systems (TF-IDF)
