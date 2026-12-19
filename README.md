@@ -57,5 +57,3 @@ I am now focused on bringing language models into real products: LLM assistants 
 ![Groq, MCP, Claude Code, scikit-learn](assets/ai.svg)
 
 LLMs (gpt-oss on Groq) with structured output (JSON Schema), LLM evaluation, prompt-injection guardrails and recommender systems (TF-IDF).
-
-<sub>Icons from [skillicons.dev](https://skillicons.dev) and [Simple Icons](https://simpleicons.org), built by `scripts/stack_icons.py`.</sub>
