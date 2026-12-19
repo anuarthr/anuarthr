@@ -4,7 +4,7 @@
 
 **Systems Engineer · Full-Stack & Backend Developer**
 
-Santa Marta, Colombia · Open to new opportunities
+Open to new opportunities
 
 <a href="https://anuarthr.vercel.app/"><img src="assets/contact-portfolio.svg" alt="Portfolio" height="70"></a>&nbsp;&nbsp;
 <a href="https://www.linkedin.com/in/anuarthrincong/"><img src="assets/contact-linkedin.svg" alt="LinkedIn" height="70"></a>&nbsp;&nbsp;
