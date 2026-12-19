@@ -20,12 +20,13 @@ I am now focused on bringing language models into real products: LLM assistants 
 
 ## Experience
 
-**Full-Stack Software Developer at Quéjate** · Mar 2026 – Oct 2026 (professional internship from Jul 2026)
+**Full-Stack Software Developer at Quéjate** · Jun–Aug 2025 and Mar–Oct 2026 (professional internship from Jul 2026)
 
 - Migrated a live platform's backend from two Next.js apps to a single NestJS service (TypeScript, Prisma, PostgreSQL), incrementally and without changing the 43 endpoints used by the published mobile app.
 - Built and shipped the Android app on Google Play (React Native, Expo), with Google sign-in, a multi-step complaint form, map location and push notifications.
 - Ran an OWASP API Security Top 10 audit across four repositories and documented 28 findings; shipped production fixes for issues including unauthenticated routes and a privilege escalation, and added rate limiting.
 - Brought the backend to 3,861 automated tests (Jest) with 99% line coverage, and set up CI/CD in GitHub Actions with dependency auditing and secret scanning.
+- In 2025, built password recovery with one-time codes (expiry, attempt limits, no account enumeration) and moved the complaint due-date calculation to the server, with Colombian public holidays, so the web and the app showed the same date.
 - Ran the infrastructure (Docker on Render, Neon, AWS S3, Vercel) and coordinated AI coding agents (Claude Code), owning decisions, merges and production testing across 158 pull requests.
 
 ## Featured projects
